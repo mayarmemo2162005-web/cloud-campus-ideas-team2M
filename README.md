@@ -29,3 +29,8 @@ Each course has its own folder:
 - Extra resources
 
 
+## File Permissions
+- Instructors can upload and download files
+- Students can download course materials
+- Students can upload assignments only
+
