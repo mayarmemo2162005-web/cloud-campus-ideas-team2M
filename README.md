@@ -10,3 +10,13 @@ Course files are often shared through WhatsApp and Facebook groups. Students can
 - A separate folder for each course
 - Instructors upload lectures and resources in one place
 - Students can access the files anytime from any device
+
+## Target Users
+- Students
+- Doctors
+- Teaching assistants (TAs)
+
+## Benefits
+- All course materials are in one place
+- Students can easily find the latest version
+- Less time spent searching through group chats
