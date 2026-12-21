@@ -20,3 +20,12 @@ Course files are often shared through WhatsApp and Facebook groups. Students can
 - All course materials are in one place
 - Students can easily find the latest version
 - Less time spent searching through group chats
+
+## Course Structure
+Each course has its own folder:
+- Lectures
+- Sections and labs
+- Assignments
+- Extra resources
+
+
