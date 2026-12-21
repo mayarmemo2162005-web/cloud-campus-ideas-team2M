@@ -3,7 +3,7 @@
 A GitHub practice project proposing a shared cloud space for university course materials.
 
 ## Problem
-Course materials are often shared through different channels, such as chat groups and email. Students can miss files or struggle to find the latest version.
+Course files are often shared through WhatsApp and Facebook groups. Students can lose files or struggle to find the latest version.
 
 ## Proposed Idea
 - A shared cloud space for all course materials
